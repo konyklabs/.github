@@ -312,6 +312,13 @@ model {
       technology 'Python, stdlib'
     }
 
+    // ---------------------------------------------------------- recall-catalog
+    repo recallCatalog 'recall-catalog' {
+      #private
+      description 'A catalogue of recalls. Driving task roadmap#195.'
+      link https://github.com/konyklabs/recall-catalog
+    }
+
     // -------------------------------------------------------------------- site
     repo site 'site' {
       #private
